@@ -97,7 +97,7 @@ async function loadPython() {
     document.head.appendChild(script);
   });
   const py = await loadPyodide();
-  for (const name of ["main.py", "pda.py", "html_to_string.py", "preprocessing.py",
+  for (const name of ["main.py", "pda.py", "preprocessing.py", "rule.py",
                       "transition_function.py", "state.md", "symbol.md"]) {
     const response = await fetch(name);
     if (response.ok) py.FS.writeFile(name, await response.text());
