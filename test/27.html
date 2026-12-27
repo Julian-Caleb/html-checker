@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>27 - Survey Form (INVALID)</title>
+</head>
+<body>
+  <h1>Customer Survey</h1>
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Satisfaction</legend>
+      <label><input type="radio" name="sat" value="1" checked="checked" checked="checked"> Poor</label>
+      <label><input type="radio" name=sat value=2 checked> Fair</label>
+    </fieldset>
+    <fieldset>
+      <legend>How likely are you to recommend us?
+      <input type="range" id="nps" name="nps" min="ten" max="zero" value="seven">
+      <output for>7</output>
+    </fieldset>
+    <label for="features">Features used:</label>
+    <select id="features" name="features" multiple size="negative">
+      <option value="search" selected selected>Search</option>
+      <input type="text" placeholder="option inside select (invalid)">
+    </select>
+    <button type="submit">Submit Survey
+  </form>
+</body>
+</html>

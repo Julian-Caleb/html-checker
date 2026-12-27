@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>25 - Accordion & Gauge (VALID)</title>
+</head>
+<body>
+  <h1>Accordion with Canvas Gauge</h1>
+  <details name="faq">
+    <summary>What is HTML?</summary>
+    <p>HyperText Markup Language, the backbone of web pages.</p>
+  </details>
+  <details name="faq">
+    <summary>What is CSS?</summary>
+    <p>A language for describing the presentation of HTML documents.</p>
+  </details>
+  <figure>
+    <canvas id="gauge" width="120" height="120"></canvas>
+    <figcaption>Battery level indicator</figcaption>
+  </figure>
+  <svg width="40" height="40">
+    <circle cx="20" cy="20" r="18" fill="none" stroke="green" stroke-width="4"></circle>
+  </svg>
+  <script>
+    var ctx = document.getElementById("gauge").getContext("2d");
+    ctx.beginPath();
+    ctx.arc(60, 60, 50, 0, Math.PI * 1.4);
+    ctx.stroke();
+  </script>
+</body>
+</html>

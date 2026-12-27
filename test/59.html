@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <base target="_self">
+  <link rel="icon" href="icon.png">
+  <style>body { margin: 1em; }</style>
+  <script src="app.js" defer></script>
+  <noscript><link rel="stylesheet" href="nojs.css"></noscript>
+  <title>59 - img without alt (INVALID)</title>
+</head>
+<body>
+  <figure><img src="a.png"><figcaption>A picture</figcaption></figure>
+  <picture><source srcset="b.webp" type="image/webp"><img src="b.png" alt="B"></picture>
+  <audio controls><source src="a.mp3"></audio>
+  <video controls><source src="v.mp4"><track src="v.vtt" kind="captions"></video>
+  <iframe src="x.html" width="100" height="50"></iframe>
+  <embed src="x.pdf" type="application/pdf">
+  <object data="x.swf" width="10" height="10"></object>
+  <canvas width="10" height="10"></canvas>
+  <img src="m.png" alt="Map" usemap="#m">
+  <map name="m"><area shape="rect" coords="0,0,5,5" href="#a" alt="Area"></map>
+  <template><p><slot name="s">Slot</slot></p></template>
+  <noscript><p>No script</p></noscript>
+</body>
+</html>

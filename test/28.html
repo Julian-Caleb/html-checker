@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>28 - Styled Data Table (INVALID)</title>
+  <style>
+    .striped tr:nth-child(even { background: #f2f2f2; }
+  </style>
+</head>
+<body>
+  <h1>Employee Table</h1>
+  <table class="striped" border="1">
+    <colgroup>
+      <col class="wide" span="many">
+      <tr><td>Column defined inside colgroup (invalid)</td></tr>
+    </colgroup>
+    <thead>
+      <tr>
+        <th scope="cell">Name</th>
+        <th scope="col">Department
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Alice Smith</td>
+        <td>Engineering</td>
+        <td><time datetime="2022-13-45">Jan 2022</time>
+      <tr>
+        <td>Bob Jones<td>Marketing</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <base target="_self">
+  <link rel="icon" href="icon.png">
+  <style>body { margin: 1em; }</style>
+  <script src="app.js" defer></script>
+  <noscript><link rel="stylesheet" href="nojs.css"></noscript>
+  <title>55 - SVG and MathML (VALID)</title>
+</head>
+<body>
+  <svg width="100" height="100" viewBox="0 0 100 100">
+    <title>Shapes</title>
+    <desc>Basic shapes</desc>
+    <defs>
+      <linearGradient id="l"><stop offset="0"></stop></linearGradient>
+      <radialGradient id="r"><stop offset="1"></stop></radialGradient>
+      <clipPath id="c"><circle cx="5" cy="5" r="5"></circle></clipPath>
+      <pattern id="p" width="5" height="5"><rect width="5" height="5"></rect></pattern>
+    </defs>
+    <symbol id="y"><path d="M0 0 L5 5"></path></symbol>
+    <g><ellipse cx="9" cy="9" rx="4" ry="2"></ellipse><line x1="0" y1="0" x2="9" y2="9"></line></g>
+    <polygon points="0,0 5,0 5,5"></polygon><polyline points="0,0 9,9"></polyline>
+    <text x="1" y="9"><tspan dx="1">Hi</tspan></text>
+    <use href="#y"></use>
+  </svg>
+  <math display="block">
+    <mrow><mi>x</mi><mo>=</mo><mfrac><mn>1</mn><msqrt><mn>2</mn></msqrt></mfrac></mrow>
+    <mroot><mi>y</mi><mn>3</mn></mroot><mspace></mspace><mtext>and</mtext>
+    <msub><mi>a</mi><mn>1</mn></msub><msup><mi>b</mi><mn>2</mn></msup>
+    <mtable><mtr><mtd><mn>0</mn></mtd></mtr></mtable>
+  </math>
+</body>
+</html>

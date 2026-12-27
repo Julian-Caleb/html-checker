@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <base target="_self">
+  <link rel="icon" href="icon.png">
+  <style>body { margin: 1em; }</style>
+  <script src="app.js" defer></script>
+  <noscript><link rel="stylesheet" href="nojs.css"></noscript>
+  <title>69 - Invalid ARIA value (INVALID)</title>
+</head>
+<body>
+  <div role="tablist" aria-label="Tabs">
+    <button role="tab" aria-selected="yes" tabindex="0" data-id="1">One</button>
+    <button role="tab" aria-selected="false" tabindex="-1" data-id="2">Two</button>
+  </div>
+  <div role="tabpanel" aria-live="polite" onclick="go()" hidden><p lang="id">Halo</p></div>
+</body>
+</html>

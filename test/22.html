@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>22 - Survey Form (VALID)</title>
+</head>
+<body>
+  <h1>Customer Survey</h1>
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Satisfaction</legend>
+      <label><input type="radio" name="sat" value="1"> Poor</label>
+      <label><input type="radio" name="sat" value="2"> Fair</label>
+      <label><input type="radio" name="sat" value="3" checked> Good</label>
+      <label><input type="radio" name="sat" value="4"> Excellent</label>
+    </fieldset>
+    <fieldset>
+      <legend>How likely are you to recommend us?</legend>
+      <input type="range" id="nps" name="nps" min="0" max="10" value="7">
+      <output for="nps">7</output>
+    </fieldset>
+    <label for="features">Features used:</label>
+    <select id="features" name="features" multiple size="3">
+      <option value="search">Search</option>
+      <option value="export" selected>Export</option>
+      <option value="sharing">Sharing</option>
+    </select>
+    <button type="submit">Submit Survey</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>23 - Styled Data Table (VALID)</title>
+  <style>
+    .striped tr:nth-child(even) { background: #f2f2f2; }
+    .wide { width: 60%; }
+  </style>
+</head>
+<body>
+  <h1>Employee Table</h1>
+  <table class="striped" border="1">
+    <colgroup>
+      <col class="wide">
+      <col>
+      <col>
+    </colgroup>
+    <thead>
+      <tr>
+        <th scope="col">Name</th>
+        <th scope="col">Department</th>
+        <th scope="col">Start Date</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Alice Smith</td>
+        <td>Engineering</td>
+        <td><time datetime="2022-01-10">Jan 2022</time></td>
+      </tr>
+      <tr>
+        <td>Bob Jones</td>
+        <td>Marketing</td>
+        <td><time datetime="2023-06-01">Jun 2023</time></td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>

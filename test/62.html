@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <base target="_self">
+  <link rel="icon" href="icon.png">
+  <style>body { margin: 1em; }</style>
+  <script src="app.js" defer></script>
+  <noscript><link rel="stylesheet" href="nojs.css"></noscript>
+  <title>62 - Login form (VALID)</title>
+</head>
+<body>
+  <h1>Log in</h1>
+  <form action="/login" method="post">
+    <label for="u">User</label> <input type="text" id="u" required><br>
+    <label for="p">Password</label> <input type="password" id="p" minlength="8"><br>
+    <input type="checkbox" checked> Remember me
+    <button type="submit" disabled>Log in</button>
+  </form>
+</body>
+</html>

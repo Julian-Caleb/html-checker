@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <base target="_self">
+  <link rel="icon" href="icon.png">
+  <style>body { margin: 1em; }</style>
+  <script src="app.js" defer></script>
+  <noscript><link rel="stylesheet" href="nojs.css"></noscript>
+  <title>58 - Unknown attribute (INVALID)</title>
+</head>
+<body>
+  <form action="/send" method="post">
+    <fieldset>
+      <legend>Order</legend>
+      <label for="n">Name</label> <input type="text" id="n" list="d" required>
+      <datalist id="d"><option value="Ana"></option></datalist>
+      <select name="s"><optgroup label="Hot"><option selected>Tea</option></optgroup></select>
+      <textarea rows="2" cols="20">Note</textarea>
+      <button colour="red">Send</button>
+      <output name="o">0</output>
+      <progress value="1" max="2"></progress>
+      <meter value="1" min="0" max="2"></meter>
+    </fieldset>
+  </form>
+  <details><summary>More</summary><p>Hidden</p></details>
+  <dialog open><p>Hello</p></dialog>
+</body>
+</html>
